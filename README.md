@@ -1,4 +1,5 @@
 # My-First-Project
 My First GitHub repository
 <br>
-Author - Nainshi Rajput
+Author - Nainshi (Singh)
+
